@@ -1,4 +1,4 @@
-# Core pipeline dependencies (installed in Cell 2 of reelforge_pipeline.ipynb)
+# Core pipeline dependencies (installed in Cell 2 of src/reelforge_pipeline.ipynb)
 # Note: On Kaggle, chatterbox-tts is installed with `--no-deps` alongside the
 # pinned runtime dependencies below to avoid dependency conflicts.
 faster-whisper

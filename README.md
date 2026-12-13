@@ -44,7 +44,8 @@ flowchart LR
 
 ```text
 .
-├── reelforge_pipeline.ipynb         # Self-contained Kaggle notebook (writes & runs all pipeline modules)
+├── src/
+│   └── reelforge_pipeline.ipynb     # Self-contained Kaggle notebook (writes & runs all pipeline modules)
 ├── examples/
 │   ├── google_doc_template.txt      # Ready-to-copy Google Doc script format (single & multi-video)
 │   └── scripts.example.json         # Sample Kaggle Dataset scripts.json schema
@@ -53,14 +54,14 @@ flowchart LR
 └── .gitignore
 ```
 
-> **Note:** [`reelforge_pipeline.ipynb`](reelforge_pipeline.ipynb) is completely self-contained. Running its cells writes `config.py`, `input_loader.py`, `audio_engine.py`, `llm_engine.py`, `template.html`, `renderer.py`, `instagram_uploader.py`, and `main.py` directly into `/kaggle/working/` and executes the pipeline.
+> **Note:** [`src/reelforge_pipeline.ipynb`](src/reelforge_pipeline.ipynb) is completely self-contained. Running its cells writes `config.py`, `input_loader.py`, `audio_engine.py`, `llm_engine.py`, `template.html`, `renderer.py`, `instagram_uploader.py`, and `main.py` directly into `/kaggle/working/` and executes the pipeline.
 
 ---
 
 ## Quick Start (Kaggle)
 
 ### 1. Import & Configure the Kaggle Notebook
-1. Download [`reelforge_pipeline.ipynb`](reelforge_pipeline.ipynb) and import it into a new **Kaggle Notebook**.
+1. Download [`src/reelforge_pipeline.ipynb`](src/reelforge_pipeline.ipynb) and import it into a new **Kaggle Notebook**.
 2. In the **Right Sidebar -> Notebook Options**, set:
    - **Accelerator:** `GPU T4 x2`
    - **Internet:** `ON`

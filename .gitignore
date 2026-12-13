@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pipeline outputs & media artifacts
+outputs/
+*.mp4
+*.wav
+*.mp3
+*.gguf
+posted_ids.json
+elevenlabs_key_idx.txt
+timestamps.json
+scenes.json
+
+# Secrets & local config overrides
+.env
+.env.*
+*secret*
+*.pem
+*.key
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
